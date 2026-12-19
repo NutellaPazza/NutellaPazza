@@ -11,8 +11,11 @@
 
 ### 👋 Hi, I'm Giovanni
 
-I'm at **Bocconi University**, studying International Economics and Finance. I study financial markets, build
-trading systems and develop apps, mostly in Python and with AI tools like Claude and Codex.
+I study International Economics and Finance at **Bocconi University**. Most of my time goes into financial markets:
+I write research on them, build trading systems and develop apps, mostly in Python and with AI tools like Claude and Codex.
+
+I was drawn to physics before finance, and I still get curious about almost everything else. Away from the screen it's hiking,
+skiing and diving, or cinema, manga, chess and Super Smash Bros.
 
 - 🏦 **Co-founder and Head of DCM** at [Vantedge](https://vantedgeorg.com/), a student finance and research organisation with 50+ members across Europe and APAC
 - 📈 **Capital Markets and Quantitative Analyst** at Bocconi Students for Quantitative Finance
@@ -32,7 +35,7 @@ trading systems and develop apps, mostly in Python and with AI tools like Claude
 | [**VIX Futures Strategy Research**](https://github.com/NutellaPazza/vix-futures-strategy) | A systematic strategy on VIX futures: my own CBOE data pipeline, three backtest iterations, walk-forward and Monte Carlo analysis. 16.7% CAGR and −24.1% max drawdown over 2013–2026. |
 | [**Option Pricing Calculator**](https://github.com/NutellaPazza/option-pricing-calculator) | A Streamlit app that prices options with Black-Scholes, Monte Carlo and a binomial tree, with Greeks, heatmaps and 11 option strategies. |
 | [**BTC 5-Minute Trading System**](https://giovanni-portfolio-rho.vercel.app/projects/btc-5-minute-prediction) | Short-horizon BTC signals researched on 16 years of 1-, 5- and 15-minute data, then traded live on Polymarket for two months. |
-| [**Portfolio**](https://github.com/NutellaPazza/giovanni-portfolio) | My personal site: React, TypeScript and Vite, with all content stored as data. |
+| [**Portfolio**](https://github.com/NutellaPazza/giovanni-portfolio) | My personal site, drawn like a banknote: a WebGL shader engraves my photos in lines of ink, and each section has the colour of a euro note. React and TypeScript. |
 
 ### 📝 Research
 
@@ -97,3 +100,8 @@ trading systems and develop apps, mostly in Python and with AI tools like Claude
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
 </p>
+
+<br>
+
+<a href="https://giovanni-portfolio-rho.vercel.app/"><img src="assets/engraving.png" alt="Rock towers in a desert, engraved in green lines like a banknote" width="100%"></a>
+<sub>The landscape from one of my photos, engraved by the shader on <a href="https://giovanni-portfolio-rho.vercel.app/">my portfolio</a>.</sub>
