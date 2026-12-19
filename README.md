@@ -52,7 +52,7 @@ skiing and diving, or cinema, manga, chess and Super Smash Bros.
       <sub>Vantedge DCM · Giovanni De Stasio (sole author)</sub><br>
       <sub>Credit market flow report on DM sovereigns and USD credit: borrowers still get funded, at higher yields and shorter tenors.</sub>
     </td>
-    <td><a href="https://vantedgeorg.com/research">Vantedge ↗</a></td>
+    <td><a href="https://giovanni-portfolio-rho.vercel.app/research/who-will-buy-the-debt">Summary ↗</a></td>
   </tr>
   <tr>
     <td><code>Jul&nbsp;2026</code></td>
