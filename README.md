@@ -35,7 +35,7 @@ skiing and diving, or cinema, manga, chess and Super Smash Bros.
 | [**VIX Futures Strategy Research**](https://github.com/NutellaPazza/vix-futures-strategy) | A systematic strategy on VIX futures: my own CBOE data pipeline, three backtest iterations, walk-forward and Monte Carlo analysis. 16.7% CAGR and −24.1% max drawdown over 2013–2026. |
 | [**Option Pricing Calculator**](https://github.com/NutellaPazza/option-pricing-calculator) | A Streamlit app that prices options with Black-Scholes, Monte Carlo and a binomial tree, with Greeks, heatmaps and 11 option strategies. |
 | [**BTC 5-Minute Trading System**](https://giovanni-portfolio-rho.vercel.app/projects/btc-5-minute-prediction) | Short-horizon BTC signals researched on 16 years of 1-, 5- and 15-minute data, then traded live on Polymarket for two months. |
-| [**Portfolio**](https://github.com/NutellaPazza/giovanni-portfolio) | My personal site, drawn like a banknote: a WebGL shader engraves my photos in lines of ink, and each section has the colour of a euro note. React and TypeScript. |
+| [**Portfolio**](https://github.com/NutellaPazza/giovanni-portfolio) | My personal site, drawn like a banknote: a WebGL shader engraves my photos in lines of green ink. React and TypeScript. |
 
 ### 📝 Research
 
